@@ -10,25 +10,10 @@
 </div>
 
 
-### :woman_technologist: About Me 
+## 👩‍💻 About Me
+I'm a Data Scientist at Uncover, working with Marketing Mix Modeling.
+I build Bayesian models with Google Meridian to support marketing investment decisions.
 
-- 💻: I am an aspiring Computer Scientist from Brazil.
-I majored in Computer Science and I am currently pursuing a postgraduate program in Artificial Intelligence and Machine Learning.
-
----
-
-### :hammer_and_wrench: Languages and Tools :
-
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" title="Python" alt="Python" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/pandas/pandas-original.svg" title="Pandas" alt="Pandas" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/jupyter/jupyter-original.svg" title="Jupyter" alt="Jupyter" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/vscode/vscode-original.svg" title="VSCode" alt="VSCode" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/cplusplus/cplusplus-original.svg" title="C++" alt="C++" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/microsoft/PowerBI-Icons/blob/main/SVG/Power-BI.svg" title="Power BI" alt="Power BI" width="40" height="40"/>&nbsp;
-</div>
-
----
-
-<a href=""> <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=analuizapl&layout=compact&theme=react&line_height=40&hide=css"/> </a>
+- 🎓 BSc in Computer Science
+- 📚 Postgraduate student in AI and Machine Learning
+- 🔎 Currently studying causal inference
