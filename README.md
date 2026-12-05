@@ -1,7 +1,7 @@
 # Hello world! I'm Ana 👋
 
 <div id="header" align="center">
-  <img src="./avatar-sitting.png" width="200"/>
+  <img src="./1796429580385.png" width="250"/>
 </div>
 
 <div id="badges" align="center">
@@ -11,8 +11,8 @@
 
 
 ## 👩‍💻 About Me
-I'm a Data Scientist at Uncover, working with Marketing Mix Modeling.
-I build Bayesian models with Google Meridian to support marketing investment decisions.
+I'm a Data Scientist, working with Marketing Mix Modeling.
+I build Bayesian models to support marketing investment decisions.
 
 - 🎓 BSc in Computer Science
 - 📚 Postgraduate student in AI and Machine Learning
