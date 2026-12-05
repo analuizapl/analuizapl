@@ -1,7 +1,8 @@
 # Hello world! I'm Ana 👋
 
+
 <div id="header" align="center">
-  <img src="./1796429580385.png" width="250"/>
+  <img src="./1796429580385.jpg" width="250"/>
 </div>
 
 <div id="badges" align="center">
